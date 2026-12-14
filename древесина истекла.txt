@@ -1,0 +1,77 @@
+стекло/
+│
+├── README.md
+├── 01_концепция/
+│   └── концепция.md
+├── 02_фигма/
+│   └── figma-макет.md
+│
+├── img/                          ← мастер-папка схем (копируется в каждый снапшот)
+│   ├── chain.svg
+│   ├── float.svg
+│   ├── furnace.svg
+│   ├── cullet.svg
+│   ├── flow-calc.svg
+│   └── site-map.svg
+│
+├── 03_базовый-html/              ← снапшот задания 3 (точка входа: index.html)
+│   ├── index.html
+│   ├── industry.html
+│   ├── processes.html
+│   ├── raw.html
+│   ├── melting.html
+│   ├── emissions.html
+│   ├── bat.html
+│   ├── bat_sectors.html
+│   ├── future.html
+│   ├── refs.html
+│   └── img/                      ← копия мастер-папки img (6 файлов)
+│
+├── 04_доп-html/                  ← снапшот задания 4 (точка входа: index.html)
+│   ├── index.html                ← новая версия: блок служебных страниц
+│   ├── industry.html             ← копия из 03
+│   ├── processes.html            ← копия из 03
+│   ├── raw.html                  ← копия из 03
+│   ├── melting.html              ← копия из 03
+│   ├── emissions.html            ← копия из 03
+│   ├── bat.html                  ← копия из 03
+│   ├── bat_sectors.html          ← копия из 03
+│   ├── future.html               ← копия из 03
+│   ├── refs.html                 ← копия из 03
+│   ├── map.html                  ← новое: карта (MAP/AREA) + MARQUEE
+│   ├── author.html               ← новое: об авторе
+│   ├── feedback.html             ← новое: форма обратной связи
+│   ├── frames.html               ← новое: FRAMESET
+│   ├── frame-header.html         ← новое
+│   ├── frame-menu.html           ← новое
+│   ├── frame-main.html           ← новое
+│   ├── iframe.html               ← новое: плавающий фрейм
+│   ├── ref-glossary.html         ← новое: словарь
+│   ├── ref-markers.html          ← новое: маркерные вещества
+│   ├── ref-nomenclature.html     ← новое: номенклатура
+│   └── img/                      ← копия мастер-папки img
+│
+└── 05_css/                       ← снапшот задания 5, финальный сайт
+    ├── style.css
+    ├── index.html                ← DIV-блоки
+    ├── industry.html
+    ├── processes.html            ← 3 класса: lead / tech-text / warning
+    ├── raw.html
+    ├── melting.html              ← классы расчётов: zag / prog
+    ├── emissions.html            ← блоки: blocks / block / block-title / block-content
+    ├── bat.html
+    ├── bat_sectors.html
+    ├── future.html
+    ├── refs.html                 ← простой iframe (локальный словарь)
+    ├── map.html
+    ├── author.html
+    ├── feedback.html
+    ├── frames.html
+    ├── frame-header.html
+    ├── frame-menu.html
+    ├── frame-main.html
+    ├── iframe.html
+    ├── ref-glossary.html
+    ├── ref-markers.html
+    ├── ref-nomenclature.html
+    └── img/                      ← копия мастер-папки img
