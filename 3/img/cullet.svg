@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170" font-family="Arial, sans-serif">
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5A6468"/></marker></defs>
+  <rect width="760" height="170" fill="#FFFFFF"/>
+  <g fill="#FFFFFF" stroke="#2F5D62" stroke-width="1.5">
+    <rect x="10" y="28" width="92" height="50"/><rect x="118" y="28" width="92" height="50"/><rect x="226" y="28" width="92" height="50"/>
+    <rect x="334" y="28" width="92" height="50"/><rect x="442" y="28" width="92" height="50"/><rect x="550" y="28" width="92" height="50"/><rect x="658" y="28" width="92" height="50"/>
+  </g>
+  <g font-size="11" fill="#24292C" text-anchor="middle">
+    <text x="56" y="49">Внешний<tspan x="56" dy="13">бой</tspan></text>
+    <text x="164" y="49">Сортировка<tspan x="164" dy="13">по цвету</tspan></text>
+    <text x="272" y="56">Дробление</text>
+    <text x="380" y="49">Сепарация<tspan x="380" dy="13">(Fe, керамика)</tspan></text>
+    <text x="488" y="49">Шихта<tspan x="488" dy="13">+ бой (5:1)</tspan></text>
+    <text x="596" y="49">Стекло-<tspan x="596" dy="13">варение</tspan></text>
+    <text x="704" y="56">Изделия</text>
+  </g>
+  <g stroke="#5A6468" stroke-width="1.5" fill="none">
+    <line x1="102" y1="53" x2="116" y2="53" marker-end="url(#ar)"/><line x1="210" y1="53" x2="224" y2="53" marker-end="url(#ar)"/>
+    <line x1="318" y1="53" x2="332" y2="53" marker-end="url(#ar)"/><line x1="426" y1="53" x2="440" y2="53" marker-end="url(#ar)"/>
+    <line x1="534" y1="53" x2="548" y2="53" marker-end="url(#ar)"/><line x1="642" y1="53" x2="656" y2="53" marker-end="url(#ar)"/>
+    <polyline points="704,78 704,132 100,132 100,80" marker-end="url(#ar)"/>
+  </g>
+  <rect x="250" y="112" width="260" height="40" fill="#F5F3EC" stroke="#9C5B2E" stroke-width="1.5"/>
+  <text x="380" y="129" font-size="11" fill="#24292C" text-anchor="middle">Собственный бой: брак, кромка, гранулят<tspan x="380" dy="13">ГОСТ 34035-2016 · органика ≤2%</tspan></text>
+</svg>

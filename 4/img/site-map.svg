@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="Arial, sans-serif">
+  <rect width="960" height="520" fill="#FFFFFF"/>
+  <g stroke="#9AA8A6" stroke-width="1.5">
+    <line x1="480" y1="112" x2="92" y2="190"/><line x1="480" y1="112" x2="252" y2="190"/><line x1="480" y1="112" x2="412" y2="190"/>
+    <line x1="480" y1="112" x2="572" y2="190"/><line x1="480" y1="112" x2="732" y2="190"/><line x1="480" y1="112" x2="892" y2="190"/>
+    <line x1="252" y1="260" x2="220" y2="330"/><line x1="252" y1="260" x2="380" y2="330"/><line x1="572" y1="260" x2="540" y2="330"/>
+  </g>
+  <polygon points="480,20 550,58 550,112 410,112 410,58" fill="#2F5D62"/>
+  <text x="480" y="92" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Главная</text>
+  <g fill="#FFFFFF" stroke="#2F5D62" stroke-width="1.5">
+    <rect x="30" y="190" width="125" height="70"/><rect x="190" y="190" width="125" height="70"/><rect x="350" y="190" width="125" height="70"/>
+    <rect x="510" y="190" width="125" height="70"/><rect x="670" y="190" width="125" height="70"/><rect x="830" y="190" width="125" height="70"/>
+    <rect x="150" y="330" width="140" height="60"/><rect x="310" y="330" width="140" height="60"/><rect x="470" y="330" width="140" height="60"/>
+    <rect x="710" y="330" width="120" height="60"/><rect x="850" y="330" width="105" height="60"/>
+  </g>
+  <circle cx="660" cy="360" r="32" fill="#F5F3EC" stroke="#9C5B2E" stroke-width="1.5"/>
+  <g font-size="13" font-weight="bold" fill="#2F5D62" text-anchor="middle">
+    <text x="92" y="220">Отрасль<tspan x="92" dy="16">и рынок</tspan></text>
+    <text x="252" y="230">Технологии</text>
+    <text x="412" y="220">Выбросы,<tspan x="412" dy="16">энергия</tspan></text>
+    <text x="572" y="230">НДТ</text>
+    <text x="732" y="220">Перспек-<tspan x="732" dy="16">тивы</tspan></text>
+    <text x="892" y="230">Источники</text>
+    <text x="220" y="355">Сырьё<tspan x="220" dy="16">и шихта</tspan></text>
+    <text x="380" y="355">Стекло-<tspan x="380" dy="16">варение</tspan></text>
+    <text x="540" y="355">НДТ по<tspan x="540" dy="16">подотраслям</tspan></text>
+    <text x="660" y="365">Автор</text>
+    <text x="770" y="355">Обратная<tspan x="770" dy="16">связь</tspan></text>
+    <text x="902" y="365">Фреймы</text>
+  </g>
+  <text x="660" y="312" font-size="11" fill="#5A6468" text-anchor="middle">Служебные</text>
+  <text x="30" y="460" font-size="12" fill="#5A6468">Щёлкните по блоку, чтобы перейти к разделу. Дублирующие текстовые ссылки — под картой.</text>
+  <text x="30" y="484" font-size="12" fill="#5A6468">Подразделы «Сырьё» и «Стекловарение» относятся к «Технологиям»; «НДТ по подотраслям» — к «НДТ».</text>
+</svg>

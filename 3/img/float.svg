@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Arial, sans-serif">
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5A6468"/></marker></defs>
+  <rect width="760" height="300" fill="#FFFFFF"/>
+  <rect x="20" y="90" width="110" height="80" fill="#FFFFFF" stroke="#2F5D62" stroke-width="1.5"/>
+  <text x="75" y="125" font-size="12.5" fill="#24292C" text-anchor="middle">Стекловаренная<tspan x="75" dy="15">печь</tspan></text>
+  <rect x="150" y="118" width="60" height="24" fill="#E8B04B" stroke="#9C5B2E"/>
+  <text x="180" y="108" font-size="11" fill="#5A6468" text-anchor="middle">канал, шибер</text>
+  <rect x="210" y="90" width="290" height="110" fill="#D9DDE1" stroke="#4A555A" stroke-width="2.5"/>
+  <rect x="220" y="150" width="270" height="40" fill="#C9CDD2"/>
+  <rect x="220" y="136" width="270" height="14" fill="#BFD9D4" stroke="#2F5D62"/>
+  <g fill="#6E7681"><circle cx="260" cy="126" r="7"/><circle cx="310" cy="126" r="7"/><circle cx="360" cy="126" r="7"/><circle cx="410" cy="126" r="7"/><circle cx="460" cy="126" r="7"/></g>
+  <text x="355" y="72" font-size="12.5" fill="#24292C" text-anchor="middle">Флоат-ванна: расплав олова, ~1000 → 600 °C</text>
+  <text x="355" y="222" font-size="11.5" fill="#5A6468" text-anchor="middle">Защитная атмосфера N₂ 90–99% + H₂ 1–10% · лента 1,5–19 мм · top-ролики</text>
+  <rect x="540" y="90" width="140" height="80" fill="#FFFFFF" stroke="#2F5D62" stroke-width="1.5"/>
+  <g stroke="#C6D2D0"><line x1="575" y1="90" x2="575" y2="170"/><line x1="610" y1="90" x2="610" y2="170"/><line x1="645" y1="90" x2="645" y2="170"/></g>
+  <text x="610" y="125" font-size="12.5" fill="#24292C" text-anchor="middle">Лер (отжиг)<tspan x="610" dy="15">600 → 60 °C</tspan></text>
+  <rect x="700" y="100" width="50" height="60" fill="#F5F3EC" stroke="#9C5B2E" stroke-width="1.5"/>
+  <text x="725" y="135" font-size="11.5" fill="#24292C" text-anchor="middle">Резка</text>
+  <g stroke="#5A6468" stroke-width="1.5" fill="none">
+    <line x1="130" y1="130" x2="148" y2="130" marker-end="url(#ar)"/>
+    <line x1="210" y1="130" x2="218" y2="130" marker-end="url(#ar)"/>
+    <line x1="500" y1="143" x2="538" y2="143" marker-end="url(#ar)"/>
+    <line x1="680" y1="130" x2="698" y2="130" marker-end="url(#ar)"/>
+  </g>
+  <text x="20" y="262" font-size="11.5" fill="#5A6468">Линия «флоат-ванна + лер» — около 200 м до резки; в начале лера обе стороны обрабатываются SO₂.</text>
+  <text x="20" y="282" font-size="11.5" fill="#5A6468">Равновесная толщина расплава на олове ~7 мм; для толщин &gt;12 мм — графитовые барьеры.</text>
+</svg>
